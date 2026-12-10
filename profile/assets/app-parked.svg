@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="330" viewBox="0 0 590 330">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b16"/><stop offset="1" stop-color="#0c1630"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#3b82f6" stop-opacity=".6"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset=".5" stop-color="#60a5fa" stop-opacity=".15"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+  <clipPath id="clip"><rect width="590" height="330" rx="22"/></clipPath>
+</defs>
+<style>
+  .gl{transform-box:fill-box;transform-origin:center;animation:gl 9s ease-in-out infinite}
+  @keyframes gl{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-70px,40px) scale(1.25)}}
+  .in{animation:in 1.2s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes in{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:none}}
+  
+</style>
+<g clip-path="url(#clip)">
+  <rect width="590" height="330" fill="url(#bg)"/>
+  <ellipse class="gl" cx="470" cy="110" rx="220" ry="160" fill="url(#glow)"/>
+  <g opacity=".5" stroke="#93c5fd" stroke-opacity=".25"><line x1="-200" y1="330" x2="171" y2="205"/><line x1="-120" y1="330" x2="191" y2="205"/><line x1="-40" y1="330" x2="211" y2="205"/><line x1="40" y1="330" x2="231" y2="205"/><line x1="120" y1="330" x2="251" y2="205"/><line x1="200" y1="330" x2="271" y2="205"/><line x1="280" y1="330" x2="291" y2="205"/><line x1="360" y1="330" x2="311" y2="205"/><line x1="440" y1="330" x2="331" y2="205"/><line x1="520" y1="330" x2="351" y2="205"/><line x1="600" y1="330" x2="371" y2="205"/><line x1="680" y1="330" x2="391" y2="205"/><line x1="760" y1="330" x2="411" y2="205"/></g>
+  <g transform="translate(440 215)">
+    <rect x="-38" y="-120" width="76" height="200" fill="#1e293b" stroke="#facc15" stroke-width="3"/>
+    <rect x="-38" y="-120" width="76" height="22" fill="#facc15"/>
+    <text x="0" y="-104" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="800" fill="#0f172a">B2</text>
+    <text x="0" y="-40" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="#facc15">37</text>
+    <g transform="translate(0 -150)"><circle r="10" fill="#3b82f6" fill-opacity=".4"><animate attributeName="r" values="8;30" dur="1.8s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values=".5;0" dur="1.8s" repeatCount="indefinite"/></circle>
+      <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="1.8s" repeatCount="indefinite"/>
+      <path d="M0 0 C -12 -15, -14 -20, -14 -26 A 14 14 0 1 1 14 -26 C 14 -20, 12 -15, 0 0 Z" fill="#60a5fa"/><text x="0" y="-21" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="800" fill="#fff">P</text></g></g>
+  </g>
+  <g><animateTransform attributeName="transform" type="translate" values="0 120;0 120;0 0;0 0;0 120" keyTimes="0;.15;.25;.85;1" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1;.6 0 .8 .2"/>
+    <rect x="36" y="234" width="300" height="62" rx="31" fill="#000" fill-opacity=".6" stroke="#ffffff" stroke-opacity=".15"/>
+    <circle cx="68" cy="265" r="18" fill="#3b82f6"/><text x="68" y="271" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#fff">P</text>
+    <text x="98" y="261" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">B2 · Pillar 37</text>
+    <text x="98" y="282" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#93c5fd">Parked 2h ago</text></g>
+  <g class="in">
+    <text x="36" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#60a5fa">PARKING · iOS</text>
+    <text x="36" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" fill="#eff6ff">Parked</text>
+    <text x="36" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="500" fill="#bfdbfe">주차했지 · Floor &amp; Spot</text>
+    <text x="36" y="186" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#eff6ff" fill-opacity=".72">Save your spot with Siri. See it on your Lock Screen.</text>
+  </g>
+</g>
+<rect x="1" y="1" width="588" height="328" rx="22" fill="none" stroke="url(#bd)" stroke-opacity=".75" stroke-width="2"/>
+</svg>
