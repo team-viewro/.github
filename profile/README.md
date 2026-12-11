@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/logo.svg" height="48" alt="Viewro" />
+
 <img src="./assets/banner.svg" width="100%" alt="Viewro — Redefining how the world sees everyday life." />
 
 <img src="./assets/typing.svg" width="100%" alt="Camera. Memory. Productivity. Reimagined." />
@@ -26,16 +28,16 @@
       <a href="https://apps.apple.com/app/id6834975685"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download on the App Store" /></a>
     </td>
     <td width="50%" align="center">
-      <img src="./assets/app-filmstudio.svg" width="100%" alt="Film Studio: Analog Camera" /><br/>
+      <a href="https://apps.apple.com/app/id6839455667"><img src="./assets/app-filmstudio.svg" width="100%" alt="Film Studio: Analog Camera" /></a><br/>
       <b>Film Studio</b> · <sub><a href="https://github.com/team-viewro/filmstudio-support">Support</a> · <a href="https://github.com/team-viewro/filmstudio-support/blob/main/PRIVACY.md">Privacy</a></sub><br/>
-      <img src="https://img.shields.io/badge/App_Store-Coming_soon-555?style=flat-square&logo=appstore&logoColor=white" alt="Coming soon to the App Store" />
+      <a href="https://apps.apple.com/app/id6839455667"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download on the App Store" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="./assets/app-everystep.svg" width="100%" alt="Everystep: Travel Journal" /><br/>
+      <a href="https://apps.apple.com/app/id6839575361"><img src="./assets/app-everystep.svg" width="100%" alt="Everystep: Travel Journal" /></a><br/>
       <b>Everystep</b> · <sub><a href="https://team-viewro.github.io/everystep-support/">Support</a></sub><br/>
-      <img src="https://img.shields.io/badge/App_Store-Coming_soon-555?style=flat-square&logo=appstore&logoColor=white" alt="Coming soon to the App Store" />
+      <a href="https://apps.apple.com/app/id6839575361"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download on the App Store" /></a>
     </td>
     <td width="50%" align="center">
       <a href="https://apps.apple.com/app/id6844986548"><img src="./assets/app-parked.svg" width="100%" alt="Parked — 주차했지" /></a><br/>
